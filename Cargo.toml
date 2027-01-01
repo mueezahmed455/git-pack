@@ -1,0 +1,8 @@
+[package]
+name = "git-pack"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Pure-std Git Packfile v2, Pack Index v2, DEFLATE/zlib, delta, and SHA-1 reader and verifier"
+
+[dependencies]
